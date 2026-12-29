@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>AURELIA ROYALE | Luxury Hair, Bridal &amp; Spa Lounge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">AURELIA<span>ROYALE</span></a>
+      <button class="burger" id="burger" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#transformations">Transformations</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#packages">VIP Deals</a>
+        <a href="#contact">Contact</a>
+        <a href="#booking" class="btn-gold">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-shade"></div>
+    <div class="container hero-content">
+      <span class="vip-tag reveal">&#10022; LUXURY HAIR, SKIN &amp; BRIDAL LOUNGE</span>
+      <h1 class="reveal">Where Beauty Becomes <br><span class="gold-shimmer">Royal Artistry</span></h1>
+      <p class="reveal">Experience bespoke hair styling, 24K gold facials, and signature bridal makeovers in an atmosphere of pure elegance.</p>
+      <div class="hero-btns reveal">
+        <a href="#booking" class="btn-gold">Reserve VIP Slot</a>
+        <a href="#services" class="btn-outline-gold">Explore Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section ivory">
+    <div class="container">
+      <div class="sec-title reveal">
+        <span class="kicker">SIGNATURE TREATMENTS</span>
+        <h2>Our Luxury <em>Services</em></h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="srv-card reveal">
+          <div class="srv-art art-hair">
+            <span class="art-icon">&#9986;</span>
+            <span class="art-label">COUTURE HAIR</span>
+          </div>
+          <div class="srv-body">
+            <div class="srv-head">
+              <h3>Keratin &amp; Silk Styling</h3>
+              <span class="price">Rs. 4,500</span>
+            </div>
+            <p>Precision haircuts, velvet blowouts, and frizz-free Brazilian keratin glossing.</p>
+          </div>
+        </div>
+
+        <div class="srv-card reveal">
+          <div class="srv-art art-facial">
+            <span class="art-icon">&#10022;</span>
+            <span class="art-label">24K GOLD SKIN</span>
+          </div>
+          <div class="srv-body">
+            <div class="srv-head">
+              <h3>24K Gold Hydra-Facial</h3>
+              <span class="price">Rs. 9,500</span>
+            </div>
+            <p>Deep pore rejuvenation infused with pure gold peptides for instant glass-skin glow.</p>
+          </div>
+        </div>
+
+        <div class="srv-card reveal">
+          <div class="srv-art art-bridal">
+            <span class="art-icon">&#9819;</span>
+            <span class="art-label">BRIDAL SUITE</span>
+          </div>
+          <div class="srv-body">
+            <div class="srv-head">
+              <h3>Signature Bridal Glam</h3>
+              <span class="price">Rs. 35,000</span>
+            </div>
+            <p>Waterproof HD airbrush makeup and couture hairstyling in our private bridal suite.</p>
+          </div>
+        </div>
+
+        <div class="srv-card reveal">
+          <div class="srv-art art-nails">
+            <span class="art-icon">&#10023;</span>
+            <span class="art-label">NAIL COUTURE</span>
+          </div>
+          <div class="srv-body">
+            <div class="srv-head">
+              <h3>Couture Nail Lounge</h3>
+              <span class="price">Rs. 4,000</span>
+            </div>
+            <p>Gel extensions, chrome finishes, and botanical rose-petal spa pedicures.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="transformations" class="section dark">
+    <div class="container">
+      <div class="sec-title reveal">
+        <span class="kicker">DRAG OR SWIPE TO COMPARE</span>
+        <h2>Real <em>Transformations</em></h2>
+      </div>
+
+      <div class="ba-wrapper reveal">
+        <div class="ba-panel ba-after-bg">
+          <div class="ba-visual">
+            <span class="ba-crown">&#9819;</span>
+            <h3>24K Silk &amp; Radiance Finish</h3>
+            <p>Mirror-shine keratin gloss + luminous gold peptide glow</p>
+          </div>
+        </div>
+        <div class="ba-panel ba-before-bg ba-before" id="baBefore">
+          <div class="ba-visual">
+            <span class="ba-crown muted-icon">&#10023;</span>
+            <h3>Natural Unstyled Texture</h3>
+            <p>Dryness, frizz &amp; dullness before treatment</p>
+          </div>
+        </div>
+        <div class="ba-slider-line" id="baLine">
+          <div class="ba-handle">&#8644;</div>
+        </div>
+        <input type="range" min="5" max="95" value="50" class="ba-range" id="baRange" aria-label="Before and After Comparison" />
+        <span class="ba-label left">BEFORE</span>
+        <span class="ba-label right">AFTER</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section dark">
+    <div class="container">
+      <div class="sec-title reveal">
+        <span class="kicker">VISUAL PORTFOLIO</span>
+        <h2>The Royal <em>Lookbook</em></h2>
+      </div>
+
+      <div class="tabs reveal">
+        <button class="tab-btn active" data-cat="all">All Work</button>
+        <button class="tab-btn" data-cat="hair">Hair Art</button>
+        <button class="tab-btn" data-cat="makeup">Bridal &amp; Glam</button>
+        <button class="tab-btn" data-cat="spa">Skin &amp; Spa</button>
+      </div>
+
+      <div class="gal-grid">
+        <div class="gal-item reveal" data-cat="hair">
+          <div class="gal-visual v-hair-1"><span class="v-emblem">&#9986;</span></div>
+          <div class="gal-cap"><h4>Caramel Balayage</h4><span>Hair Artistry</span></div>
+        </div>
+        <div class="gal-item reveal" data-cat="makeup">
+          <div class="gal-visual v-makeup-1"><span class="v-emblem">&#9819;</span></div>
+          <div class="gal-cap"><h4>Velvet Evening Look</h4><span>Makeup Studio</span></div>
+        </div>
+        <div class="gal-item reveal" data-cat="spa">
+          <div class="gal-visual v-spa-1"><span class="v-emblem">&#10048;</span></div>
+          <div class="gal-cap"><h4>Aromatherapy Spa</h4><span>Wellness</span></div>
+        </div>
+        <div class="gal-item reveal" data-cat="hair">
+          <div class="gal-visual v-hair-2"><span class="v-emblem">&#10022;</span></div>
+          <div class="gal-cap"><h4>Precision Silk Cut</h4><span>Hair Lounge</span></div>
+        </div>
+        <div class="gal-item reveal" data-cat="makeup">
+          <div class="gal-visual v-makeup-2"><span class="v-emblem">&#10070;</span></div>
+          <div class="gal-cap"><h4>Maharani Bridal</h4><span>Bridal Suite</span></div>
+        </div>
+        <div class="gal-item reveal" data-cat="spa">
+          <div class="gal-visual v-spa-2"><span class="v-emblem">&#10023;</span></div>
+          <div class="gal-cap"><h4>Botanical Radiance</h4><span>Skincare</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages" class="section ivory">
+    <div class="container">
+      <div class="sec-title reveal">
+        <span class="kicker">CURATED INDULGENCE</span>
+        <h2>VIP <em>Packages</em></h2>
+      </div>
+
+      <div class="pkg-grid">
+        <div class="pkg-box reveal">
+          <h3>Silver Radiance</h3>
+          <div class="pkg-cost">Rs. 10,500</div>
+          <ul>
+            <li>Botanical Glow Facial</li>
+            <li>Signature Haircut &amp; Blowout</li>
+            <li>Classic Manicure &amp; Pedicure</li>
+            <li>Complimentary Detox Tea</li>
+          </ul>
+          <a href="#booking" class="btn-dark">Select Package</a>
+        </div>
+
+        <div class="pkg-box pkg-vip reveal">
+          <div class="ribbon">MOST POPULAR VIP</div>
+          <h3>24K Imperial Gold</h3>
+          <div class="pkg-cost">Rs. 21,000</div>
+          <ul>
+            <li>24K Pure Gold Hydra-Facial</li>
+            <li>Keratin Protein Hair Spa</li>
+            <li>60-Min Aromatherapy Massage</li>
+            <li>Gel Manicure &amp; Rose Pedicure</li>
+            <li>Private VIP Lounge Access</li>
+          </ul>
+          <a href="#booking" class="btn-gold">Claim VIP Deal</a>
+        </div>
+
+        <div class="pkg-box reveal">
+          <h3>Royal Bridal</h3>
+          <div class="pkg-cost">Rs. 48,000</div>
+          <ul>
+            <li>2-Day Pre-Bridal Skin &amp; Hair Prep</li>
+            <li>Signature HD Bridal Makeup</li>
+            <li>Full Body Moroccan Bath</li>
+            <li>Luxury Nail Extensions &amp; Art</li>
+          </ul>
+          <a href="#booking" class="btn-dark">Select Package</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section dark">
+    <div class="container split-contact" id="booking">
+      <div class="panel-dark reveal">
+        <span class="kicker">INSTANT RESERVATION</span>
+        <h2>Book Your <em>Appointment</em></h2>
+        <form id="bookForm">
+          <div class="row-2">
+            <input type="text" id="cName" placeholder="Your Full Name" required />
+            <input type="tel" id="cPhone" placeholder="Phone / WhatsApp Number" required />
+          </div>
+          <div class="row-2">
+            <select id="cService" required>
+              <option value="" disabled selected>Select Service or VIP Package</option>
+              <option>Keratin &amp; Silk Styling (Rs. 4,500)</option>
+              <option>24K Gold Hydra-Facial (Rs. 9,500)</option>
+              <option>Signature Bridal Glam (Rs. 35,000)</option>
+              <option>24K Imperial Gold VIP Package (Rs. 21,000)</option>
+              <option>Royal Bridal Package (Rs. 48,000)</option>
+            </select>
+            <input type="date" id="cDate" required />
+          </div>
+          <textarea id="cNotes" rows="3" placeholder="Any special request or preferred stylist..."></textarea>
+          <button type="submit" class="btn-gold" style="width:100%;">Confirm VIP Booking</button>
+        </form>
+      </div>
+
+      <div class="panel-dark reveal">
+        <span class="kicker">CONTACT &amp; LOCATION</span>
+        <h2>Visit Our <em>Lounge</em></h2>
+        <div class="info-line">
+          <strong>Address</strong>
+          <p>Plot 24-C, Zamzama Boulevard, DHA Phase 5, Karachi</p>
+        </div>
+        <div class="info-line">
+          <strong>Call / WhatsApp Concierge</strong>
+          <p>+92 300 8291044</p>
+        </div>
+        <div class="info-line">
+          <strong>Email</strong>
+          <p>concierge@aureliaroyale.pk</p>
+        </div>
+        <div class="info-line">
+          <strong>Opening Hours</strong>
+          <p>Tue – Sun: 11:00 AM – 10:00 PM (Mon: Private VIP Only)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container foot-inner">
+      <a href="#home" class="brand">AURELIA<span>ROYALE</span></a>
+      <p>&copy; 2026 Aurelia Royale Salon &amp; Spa. All Rights Reserved.</p>
+      <div class="socials">
+        <a href="#home">Instagram</a>
+        <a href="#home">Facebook</a>
+        <a href="#contact">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="popupModal">
+    <div class="modal-card">
+      <div class="tick">&#10003;</div>
+      <h3 style="font-family:var(--font-serif); font-size:1.9rem; margin-bottom:0.6rem;">VIP Slot Reserved!</h3>
+      <p id="popupMsg" style="color:var(--muted-light); font-size:0.92rem; margin-bottom:1.5rem;"></p>
+      <button class="btn-gold" id="closePopup">Done</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
